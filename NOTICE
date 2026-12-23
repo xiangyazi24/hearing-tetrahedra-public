@@ -1,0 +1,74 @@
+Isospectral Tetrahedra Are Congruent, in Lean 4
+Copyright 2026 Xiang Huang
+
+This library is licensed under the Apache License, Version 2.0; see the file LICENSE.
+It contains code from the four sources below. The code of each of them is licensed under the
+Apache License, Version 2.0, and the files have been modified.
+
+
+1. ATLAS
+
+Copyright (c) Meta Platforms, Inc. and affiliates.
+All rights reserved.
+
+Repository:  https://github.com/facebookresearch/atlas-lean
+Commit:      93b5d7d4398ee849d5723c1518c5c01bb26f18ee
+Original:    library/MathlibExt/Analysis/Calculus/DividedDifference.lean
+Our file:    HearingTetrahedra/StrictTie/DividedDifference.lean
+Changes:     The iterated Rolle theorem and the mean value theorem assume smoothness on the open
+             unit interval only, with the nodes in it, and the divided difference has its own
+             definition.
+
+ATLAS has a file NOTICE. At the commit above each of its notices names the modules it belongs to,
+or refers to a source that the header of a module records. DividedDifference.lean is not among
+these modules, and its header, which is copied above, records no other source.
+
+The license file of ATLAS opens with this line:
+"Codebase is not intended for use to train, fine-tune, distill, evaluate, or otherwise develop ML models"
+
+
+2. Arda, by Peter W. Murphy
+
+Repository:  https://github.com/DrMurphyIsIn/Arda
+Commit:      af4fde8972eb6d4e78c7d9a95933b18b81adf52d
+Original:    telperion/examples/zeta_zero_localization/lean/RHInBoxAnalytic.lean
+             telperion/examples/zeta_zero_localization/lean/DiffractionCore.lean
+Our files:   HearingTetrahedra/EdgeHeat/Rectangle.lean
+             HearingTetrahedra/EdgeHeat/Cubic.lean (the proof of rectangleBoundary_congr)
+Changes:     The winding number and the Cauchy-Goursat lemma are restated for the boundary
+             integral of this library, and the integrability on the sides is a lemma of its own.
+             The two logarithm lemmas and the slope lemma are the original ones with other names
+             of variables. In Cubic.lean the argument that the sides avoid the pole is stated for
+             two functions that agree away from it.
+
+The original files have no copyright line. The license that applies to them is stated in the
+file LICENSING.md of that repository.
+
+
+3. openai/math
+
+Repository:  https://github.com/openai/math
+Commit:      25d68c071b4859f800ddbe07a3d51f37830104d2
+Original:    lean/OAI/DifferentialTopology/MorseLemma.lean
+Our files:   HearingTetrahedra/Library/StationaryPhase/Hadamard.lean
+             HearingTetrahedra/Library/StationaryPhase/MorseLemma.lean
+Changes:     The proofs use the Fréchet derivative and the inverse function theorem of Mathlib
+             instead of the interfaces of the original, and the versions with a parameter are new.
+
+The original file has no copyright line, and the license file of that repository names no
+copyright holder.
+
+
+4. The statement of problem QED-M009, by floration
+
+Repository:  https://github.com/floration/QED
+Commit:      a645d57515ac4844aee7f0ade40157bc6812e56a
+Original:    problems/QED-M009/Statement.lean
+Our file:    HearingTetrahedra/ProblemStatement.lean
+Changes:     Comments and imports. The definitions and Claim are unchanged.
+
+The GitHub repository has no license file. The same code was published by its author on Prove2Me,
+https://prove2.me, as the public definition QED_M009
+(id da05923b-e4a4-5331-ad06-c9f96101c7cf, created 2026-11-28). By the terms of Prove2Me,
+https://prove2.me/terms, effective 2026-09-24, public contributions are licensed under the
+Apache License, Version 2.0, by their contributor.

@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this library, please cite it as below."
+type: software
+title: "Isospectral Tetrahedra Are Congruent, in Lean 4"
+abstract: >-
+  A proof in Lean 4 that two nondegenerate tetrahedra in three-dimensional
+  Euclidean space with the same Dirichlet spectrum, counted with multiplicity,
+  are congruent. The library also contains the Dirichlet spectrum of a bounded
+  domain by the min-max formula, its heat trace, and the wave kernel of a wedge
+  near the diffracted front. The theorem depends only on the axioms propext,
+  Classical.choice and Quot.sound.
+authors:
+  - family-names: Huang
+    given-names: Xiang
+    affiliation: "University of Illinois Springfield"
+repository-code: "https://github.com/xiangyazi24/hearing-tetrahedra-public"
+url: "https://github.com/xiangyazi24/hearing-tetrahedra-public"
+license: Apache-2.0
+version: 1.0.0
+date-released: 2026-12-23
+keywords:
+  - Lean 4
+  - formal verification
+  - inverse spectral geometry
+  - Dirichlet Laplacian
+  - tetrahedron
+  - heat trace
+  - wave trace
