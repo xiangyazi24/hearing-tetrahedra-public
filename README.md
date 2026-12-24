@@ -14,9 +14,16 @@ def Claim : Prop :=
 theorem congruent_of_isospectral : Claim
 ```
 
-The proof has 1,468 modules and about 310,000 lines. The theorem depends only on the axioms `propext`, `Classical.choice` and `Quot.sound`, and the library contains no `sorry`.
+The proof has 1,468 modules and about 310,000 lines. The theorem depends only on the axioms `propext`, `Classical.choice` and `Quot.sound`, and the library contains no `sorry`. The same theorem has been proved on [Prove2Me](https://prove2.me/theorems/a3d5b601-9d90-46ae-86e3-c3a258d16f7a), where the proof is divided into 315 smaller theorems with explanations.
 
 The proof, the Lean code and this text were written with large language models under the direction of the author, who works in theoretical computer science and not in spectral geometry. That the theorem is true rests on the formal proof. To check it, read [`ProblemStatement.lean`](HearingTetrahedra/ProblemStatement.lean) and run the check file as described below. Corrections and reuse are welcome.
+
+## Papers
+
+- [*Isospectral Euclidean tetrahedra are congruent*](papers/isospectral-tetrahedra.pdf) (58 pages) gives the main ideas and proves the central steps. It is written for readers who know spectral geometry.
+- [*The spectrum of a tetrahedron*](papers/spectrum-of-a-tetrahedron.pdf) (194 pages) contains all proofs and assumes no background in spectral geometry.
+
+The texts explain the proof. The kernel of Lean has checked the formal proof and not the texts, and they say where the two take different routes.
 
 ## What to read to trust the statement
 
